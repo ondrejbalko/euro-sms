@@ -671,10 +671,10 @@ final class EuroSmsServiceConcurrencyTest extends TestCase
             }
 
             /**
+             * Required by Guzzle 7; Guzzle 8 no longer declares getConfig() on its interface.
              * @param string|null $option
              * @return mixed
              */
-            #[\Override]
             public function getConfig(?string $option = null): mixed
             {
                 return null;
