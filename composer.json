@@ -19,7 +19,7 @@
       "email": "ondrej.balko@gmail.com"
     }
   ],
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "minimum-stability": "stable",
   "require": {
     "php": ">=8.5",
